@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Pisang Ananta</title>
+    <link rel="icon" type="image/png" href="assets/logotitle.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tambahkan link Font Awesome untuk Icon Sosmed -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        .btn-outline.active-btn {
+            background-color: #f39c12; 
+            color: white !important;
+            border-color: #f39c12;
+        }
+
+        .contact-grid-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Dua kolom di desktop */
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .contact-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px;
+            background: #ffffff;
+            border-radius: 12px;
+            border: 1px solid #eee;
+            transition: 0.3s;
+            text-decoration: none; /* Hilangkan garis bawah link */
+        }
+
+        .contact-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Warna Ikon Sosmed */
+        .icon-ig { color: #E1306C; font-size: 1.5rem; }
+        .icon-wa { color: #25D366; font-size: 1.5rem; }
+        .icon-tt { color: #000000; font-size: 1.5rem; }
+        .icon-loc { color: #FF0000; font-size: 1.5rem; }
+
+        .contact-box .text h3 {
+            font-size: 0.7rem;
+            color: #888;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-box .text p {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #333;
+            margin: 0;
+        }
+
+        @media screen and (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr !important;
+                display: flex !important;
+                flex-direction: column;
+            }
+            .contact-grid-info { 
+                grid-template-columns: 1fr; /* Satu kolom di mobile */
+                order: 3; 
+            }
+
+            .hero-text {
+        order: 1;
+        width: 100%;
+        text-align: center !important; 
+    }
+
+    .hero-text .description {
+        text-align: center !important;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-grid-info {
+        order: 3;
+        width: 100%;
+        /* Membuat container kartu sosmed rata tengah */
+        display: flex !important;
+        flex-direction: column;
+        align-items: center; 
+    }
+
+    .contact-box {
+        /* Menyesuaikan lebar kartu agar tidak melebar penuh saat di tengah */
+        width: 100%;
+        max-width: 300px; 
+        justify-content: center; /* Mengetengahkan ikon dan teks di dalam kartu */
+    }
+            .hero-image-container { 
+                order: 2; 
+                margin: 20px 0 !important;
+                height: 250px !important;
+            }
+
+            .hero-img {
+                width: 100% !important; /* Gambar memenuhi lebar container */
+                height: auto !important;
+                border-radius: 20px;
+                object-fit: contain; /* Memastikan gambar tidak terpotong */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="main-card shadow">
+            <nav class="navbar-internal">
+                <div class="logo-area">
+                    <img src="assets/logo.png" alt="Logo Pisang Ananta" class="main-logo">
+                    <span class="brand-name">PISANG ANANTA</span>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="katalog.html">Katalog</a>
+                    <a href="tentang.html">Tentang Kami</a>
+                    <a href="kontak.html">
+                        <button class="btn-outline active-btn">Hubungi Kami</button>
+                    </a>
+                </div>
+            </nav>
+
+            <div class="hero-grid" style="grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px;">
+                <div class="hero-text">
+                    <h1 class="main-title">Mari Terhubung dengan<br><span class="accent">Pisang Ananta</span></h1>
+                    <p class="description">Klik salah satu saluran di bawah ini untuk terhubung langsung dengan kami.</p>
+                    
+                    <div class="contact-grid-info">
+                        <!-- Lokasi -->
+                        <a href="https://maps.app.goo.gl/PvqEhoCkfpksf6pa6" target="_blank" class="contact-box">
+                            <i class="fa-solid fa-location-dot icon-loc"></i>
+                            <div class="text">
+                                <h3>Lokasi</h3>
+                                <p>Bekasi, Jawa Barat</p>
+                            </div>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/628123456789" class="contact-box">
+                            <i class="fa-brands fa-whatsapp icon-wa"></i>
+                            <div class="text">
+                                <h3>WhatsApp</h3>
+                                <p>0812-3456-789</p>
+                            </div>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://instagram.com/pisangananta" class="contact-box">
+                            <i class="fa-brands fa-instagram icon-ig"></i>
+                            <div class="text">
+                                <h3>Instagram</h3>
+                                <p>@pisangananta</p>
+                            </div>
+                        </a>
+
+                        <!-- TikTok -->
+                        <a href="https://tiktok.com/@pisangananta" class="contact-box">
+                            <i class="fa-brands fa-tiktok icon-tt"></i>
+                            <div class="text">
+                                <h3>TikTok</h3>
+                                <p>@pisangananta</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-container" style="height: 350px;">
+                    <img src="assets/lokasi.png" alt="Kontak Pisang Ananta" class="hero-img" style="border-radius: 20px;">
+                </div>
+            </div>
+        </header>
+
+        <div class="bottom-grid">
+    <!-- Kartu Jam Operasional (Sekarang sudah rata tengah) -->
+    <div class="bottom-card shadow" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
+        <h2 class="section-title">Jam Operasional</h2>
+        <p class="description">
+            <strong>Senin - Sabtu:</strong><br>
+            08.00 - 20.00 WIB<br><br>
+            <strong>Minggu & Hari Libur:</strong><br>
+            Tutup
+        </p>
+    </div>
+
+            <div class="bottom-card shadow" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                <h2 class="section-title">Kritik & Saran</h2>
+                <p class="description">Masukan Anda sangat berharga bagi perkembangan Pisang Ananta.</p>
+                <a href="mailto:halo@pisangananta.com" style="text-decoration: none; margin-top: 15px;">
+                    <button class="btn-primary rounded">Kirim Email</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

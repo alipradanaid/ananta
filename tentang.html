@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Pisang Ananta</title>
+    <link rel="icon" type="image/png" href="assets/logotitle.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Media Query untuk Mobile (Layar di bawah 768px) */
+@media screen and (max-width: 768px) {
+    .hero-grid {
+        /* Mengubah grid menjadi satu kolom agar menumpuk ke bawah */
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: 1fr !important;
+    }
+
+    .hero-text {
+        /* Memastikan urutan judul tetap di atas */
+        order: 1;
+    }
+
+    .hero-image-container {
+        /* Gambar pindah ke bawah judul */
+        order: 2; 
+        margin-top: 0px;
+        height: auto !important; /* Agar gambar proporsional di mobile */
+    }
+
+    .hero-text .description {
+        order: 3;
+        text-align: justify !important;
+    }
+
+    .bottom-card .description {
+        order: initial;
+    }
+
+    .description {
+        /* Deskripsi pindah ke bawah gambar */
+        order: 3;
+        text-align: justify; /* Rata kiri kanan sesuai permintaan */
+        margin-top: 10px;
+    }
+    
+    .hero-img {
+        width: 100%;
+        max-width: 400px; /* Membatasi lebar gambar agar tidak terlalu besar di mobile */
+        height: auto;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Header & Navigasi Tetap Konsisten -->
+        <header class="main-card shadow">
+            <nav class="navbar-internal">
+                <div class="logo-area">
+                    <img src="assets/logo.png" alt="Logo Pisang Ananta" class="main-logo">
+                    <span class="brand-name">PISANG ANANTA</span>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="katalog.html">Katalog</a>
+                    <a href="tentang.html" class="active">Tentang Kami</a>
+                    <a href="kontak.html">
+                        <button class="btn-outline active-btn">Hubungi Kami</button>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Konten Tentang Kami -->
+            <div class="hero-grid" style="grid-template-columns: 1fr 1fr; align-items: center;">
+                <div class="hero-text">
+                    <h1 class="main-title">Dibalik Renyahnya<br><span class="accent">Pisang Ananta</span></h1>
+                    <p class="description" style="text-align: justify; line-height: 1.8; margin-top: 20px;">
+                       Berawal dari resep rahasia keluarga yang ingin menyajikan camilan tradisional dengan standar modern, kami berkomitmen untuk menghadirkan kebahagiaan di setiap irisan pisang yang renyah, gurih, dan penuh dedikasi. Kami percaya bahwa kualitas rasa tidak bisa dikompromi. Dengan memadukan kearifan lokal dan inovasi rasa, Pisang Ananta hadir sebagai camilan premium yang siap menemani setiap momen berharga Anda.
+                    </p>
+                </div>
+                <div class="hero-image-container" style="height: 300px; margin-bottom: 0;">
+                    <img src="assets/produksi.png" alt="Proses Produksi" class="hero-img">
+                </div>
+            </div>
+        </header>
+
+        <!-- Kartu Visi Misi -->
+        <div class="bottom-grid">
+            <div class="bottom-card shadow">
+                <h2 class="section-title">Visi Kami</h2>
+                <p class="description">Menjadi pelopor camilan pisang lokal kualitas premium yang dikenal luas karena keaslian rasa dan standar kualitas terbaik di Indonesia.</p>
+                <br>
+                <h2 class="section-title">Misi Kami</h2>
+                <ul class="bullet-list">
+                    <li>Menggunakan bahan baku pisang pilihan langsung dari petani lokal untuk menjaga kesegaran dan cita rasa alami.</li>
+                    <li>Menjamin standar kebersihan dan keamanan pangan yang ketat dalam setiap proses produksi.</li>
+                    <li>Memberikan pengalaman menikmati camilan terbaik melalui kemasan yang aman, menarik, dan layanan yang ramah.</li>
+                </ul>
+            </div>
+
+            <div class="bottom-card shadow" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                <h2 class="section-title">Gabung Menjadi Mitra</h2>
+                <p class="description">Percaya dengan kualitas rasa Pisang Ananta? Mari berkolaborasi sebagai mitra untuk menyebarkan kelezatan camilan tradisional dengan kemasan modern yang diminati pasar.</p>
+                <a href="https://wa.me/628123456789" style="text-decoration: none; margin-top: 20px;">
+                    <button class="btn-primary rounded">Gabung Sekarang</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
